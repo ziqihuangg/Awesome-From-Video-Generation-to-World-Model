@@ -1516,6 +1516,9 @@ For Robotics:
 
 <a name="7.2."></a>
 ## 7.2 World Models as Reasoning Proxy
++ [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) (2026-10-23)
+[![GitHub](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Official)](https://github.com/neuroailab/psi-0.6)
+[![Website](https://img.shields.io/badge/Website-9cf)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)
 + [DreamPlan: Efficient Reinforcement Fine-Tuning of Vision-Language Planners via Video World Models](https://arxiv.org/abs/2603.16860) (2026-03-17)
 [![Website](https://img.shields.io/badge/Website-9cf)](https://psi-lab.ai/DreamPlan/)
 + [NavThinker: Action-Conditioned World Models for Coupled Prediction and Planning in Social Navigation](https://arxiv.org/abs/2603.15359) (2026-03-16)
